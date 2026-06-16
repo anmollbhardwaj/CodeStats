@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "CodeStats",
+  "version": "1.0",
+  "description": "Analytical dashboard for tracking and comparing LeetCode profiles.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://leetcode-api-faisalshohag.vercel.app/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

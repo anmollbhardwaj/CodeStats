@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CodeStats</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bg-mesh"></div>
+
+  <div class="container">
+    <header>
+      <h1>CodeStats</h1>
+      <span class="subtitle">LeetCode Analytical System</span>
+    </header>
+
+    <div class="glass-card input-group">
+      <input type="text" id="username-input" placeholder="Enter LeetCode Username...">
+      <button id="add-user-btn">Add</button>
+    </div>
+
+    <div class="controls">
+      <div class="custom-dropdown" id="custom-dropdown">
+        <div class="dropdown-selected" id="dropdown-selected">Sort by: Name <span class="arrow">▼</span></div>
+        <div class="dropdown-options hidden-menu" id="dropdown-options">
+          <div class="dropdown-item-opt" data-value="name">Sort by: Name</div>
+          <div class="dropdown-item-opt" data-value="problems">Sort by: Solved</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="user-list" class="user-list"></div>
+  </div>
+
+  <div id="dashboard-overlay" class="overlay hidden">
+    <div class="glass-card dashboard-modal">
+      <button id="close-dashboard" class="close-btn">&times;</button>
+      <h2 id="dash-username">Username</h2>
+      <p id="dash-rank" class="dash-meta">Ranking: --</p>
+      <p id="dash-contest" class="dash-meta">Contest Rating: --</p>
+      
+      <hr class="divider">
+
+      <div class="stat-grid">
+        <div class="stat-box total">
+          <span class="stat-val" id="dash-total">0</span>
+          <span class="stat-lbl">Total Solved</span>
+        </div>
+        <div class="stat-box easy">
+          <span class="stat-val" id="dash-easy">0</span>
+          <span class="stat-lbl">Easy</span>
+        </div>
+        <div class="stat-box medium">
+          <span class="stat-val" id="dash-medium">0</span>
+          <span class="stat-lbl">Medium</span>
+        </div>
+        <div class="stat-box hard">
+          <span class="stat-val" id="dash-hard">0</span>
+          <span class="stat-lbl">Hard</span>
+        </div>
+      </div>
+
+      <div class="acceptance-container">
+        <span class="stat-lbl">Acceptance Rate</span>
+        <div class="progress-bar-bg">
+          <div id="dash-acceptance-bar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        <span id="dash-acceptance-val" class="stat-val-sm">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
